@@ -1,5 +1,8 @@
 # Amazon parent and child ASIN monitor
 
+**[V · Verp Skills](https://github.com/Verp-1222/v-amazon-asin-data-collector-pro)**  
+Created by Verp · *Turn Experience into Intelligence.*
+
 [中文](README.md) · [English](README.en.md)
 
 Amazon parent and child ASIN monitor — Confirm market and variation map, recording rank and ratings once per parent; compare dated prices, coupons, availability and other sellers by child; deliver a change digest and HTML dashboard, syncing to Feishu or scheduling only with approval

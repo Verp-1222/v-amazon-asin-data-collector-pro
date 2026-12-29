@@ -1,5 +1,8 @@
 # Listing 检查 Pro
 
+**[V · Verp Skills](https://github.com/Verp-1222/v-amazon-asin-data-collector-pro)**  
+作者 Verp · *Turn Experience into Intelligence.*
+
 [中文](README.md) · [English](README.en.md)
 
 Listing 检查 Pro — 确认站点和父子映射，父体记录排名和评分；逐子体核对价格、优惠券、库存与跟卖，按日期对比；生成变动简报和 HTML 看板，获准后才写飞书与安排推送
